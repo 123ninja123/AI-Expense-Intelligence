@@ -1,0 +1,342 @@
+date,category,amount,description
+2026-04-24,Transport,38.71,City Parking
+2026-02-12,Food,26.89,Blue Bottle Coffee
+2026-01-13,Transport,27.24,Gas Station
+2026-03-08,Transport,43.62,Metro Ticket
+2026-04-15,Transport,30.05,Train Transit
+2025-12-27,Food,71.44,Supermarket Groceries
+2026-04-21,Food,20.32,UberEats
+2026-03-20,Shopping,129.33,Nike Store
+2026-05-01,Shopping,286.96,Clothing Boutique
+2026-01-12,Entertainment,41.48,Concert Entry
+2026-06-01,Transport,13.65,Metro Ticket
+2026-05-18,Food,66.23,Whole Foods
+2026-02-26,Food,44.59,Local Diner
+2026-02-04,Food,56.49,Trader Joe's
+2026-04-17,Food,56.38,Whole Foods
+2026-06-01,Food,40.48,UberEats
+2026-04-04,Entertainment,65.87,Museum Pass
+2026-05-02,Transport,27.39,Lyft Ride
+2026-03-06,Food,53.5,Supermarket Groceries
+2026-01-04,Shopping,222.78,Target Checkout
+2026-03-19,Food,51.29,Supermarket Groceries
+2026-06-03,Transport,16.29,Train Transit
+2026-02-01,Food,28.55,Whole Foods
+2026-01-31,Food,57.46,Blue Bottle Coffee
+2026-05-13,Shopping,172.56,Nike Store
+2026-06-20,Transport,27.64,Metro Ticket
+2026-03-04,Miscellaneous,28.61,Post Office Mailing
+2026-01-14,Miscellaneous,35.66,Dry Cleaning
+2026-05-16,Miscellaneous,84.61,Pharmacy
+2026-04-29,Food,32.03,Whole Foods
+2026-05-26,Shopping,96.22,Amazon Order
+2026-01-02,Transport,28.09,Uber Ride
+2026-01-16,Shopping,284.38,Clothing Boutique
+2026-05-29,Utilities,107.54,Mobile Phone Invoice
+2026-01-09,Transport,14.06,Metro Ticket
+2026-01-27,Shopping,46.5,Clothing Boutique
+2026-04-12,Transport,47.16,City Parking
+2026-05-23,Food,26.44,UberEats
+2026-04-01,Food,18.23,UberEats
+2026-06-12,Shopping,52.63,Clothing Boutique
+2026-01-05,Transport,41.0,Metro Ticket
+2025-12-26,Food,33.54,UberEats
+2026-03-17,Shopping,24.29,Clothing Boutique
+2026-01-30,Food,14.29,UberEats
+2026-04-18,Shopping,48.74,Nike Store
+2026-06-08,Entertainment,37.52,Museum Pass
+2026-03-29,Entertainment,131.91,Netflix Subscription
+2026-04-03,Utilities,187.3,Electric Bill
+2026-04-15,Food,42.42,UberEats
+2026-02-25,Food,25.86,Local Diner
+2025-12-29,Shopping,254.2,Amazon Order
+2026-01-30,Transport,9.21,Lyft Ride
+2026-02-04,Transport,29.6,Train Transit
+2026-04-06,Entertainment,95.65,Bowling
+2026-04-26,Shopping,207.04,Amazon Order
+2026-05-20,Transport,37.1,Lyft Ride
+2026-03-30,Utilities,121.11,Mobile Phone Invoice
+2026-06-13,Shopping,63.79,Apple Accessories
+2026-01-29,Shopping,143.32,Amazon Order
+2026-05-07,Shopping,55.61,Nike Store
+2026-04-20,Entertainment,118.31,Netflix Subscription
+2026-02-20,Miscellaneous,45.95,Gym Guest Pass
+2026-03-09,Transport,30.35,Train Transit
+2026-01-01,Food,75.29,Supermarket Groceries
+2026-04-19,Shopping,200.91,Nike Store
+2026-04-29,Entertainment,143.67,Spotify Premium
+2026-05-18,Miscellaneous,96.34,Dry Cleaning
+2026-05-10,Entertainment,69.83,Museum Pass
+2026-06-12,Food,40.96,Starbucks
+2026-03-27,Transport,30.57,Gas Station
+2026-03-05,Food,34.34,Local Diner
+2026-05-26,Utilities,153.75,Water Utility
+2026-01-25,Food,44.98,UberEats
+2026-03-10,Shopping,103.47,Clothing Boutique
+2026-06-24,Food,23.97,Supermarket Groceries
+2026-01-08,Food,50.78,Whole Foods
+2026-05-12,Utilities,172.47,Mobile Phone Invoice
+2026-04-05,Food,24.63,Starbucks
+2026-02-05,Food,34.49,Local Diner
+2026-06-22,Shopping,60.51,Clothing Boutique
+2026-01-18,Transport,28.18,Uber Ride
+2026-02-21,Miscellaneous,75.57,Pharmacy
+2026-01-19,Transport,33.32,Uber Ride
+2026-03-22,Food,53.36,Supermarket Groceries
+2026-04-30,Food,67.61,Whole Foods
+2026-04-18,Food,82.72,Trader Joe's
+2026-01-07,Food,12.27,Local Diner
+2026-05-08,Transport,29.5,Uber Ride
+2025-12-29,Transport,41.44,Uber Ride
+2026-05-27,Entertainment,36.71,Concert Entry
+2026-04-22,Utilities,127.71,Electric Bill
+2026-01-13,Food,45.08,Blue Bottle Coffee
+2026-06-07,Entertainment,27.5,Concert Entry
+2026-04-20,Food,56.39,Whole Foods
+2026-03-29,Transport,12.3,Train Transit
+2026-04-06,Food,54.55,Supermarket Groceries
+2026-04-14,Transport,21.07,Gas Station
+2026-01-28,Shopping,20.17,Nike Store
+2026-01-16,Food,33.5,Starbucks
+2026-05-08,Shopping,135.19,Amazon Order
+2026-03-30,Food,17.8,Whole Foods
+2026-03-07,Transport,16.05,Lyft Ride
+2026-05-04,Utilities,87.99,Water Utility
+2026-02-15,Food,54.1,Trader Joe's
+2026-05-22,Miscellaneous,55.86,Pharmacy
+2026-06-03,Entertainment,114.26,Concert Entry
+2026-04-23,Entertainment,137.56,Museum Pass
+2026-02-10,Food,32.55,Supermarket Groceries
+2026-05-14,Miscellaneous,24.09,Pharmacy
+2026-03-04,Transport,45.17,Uber Ride
+2026-03-30,Transport,8.4,Lyft Ride
+2026-05-25,Entertainment,88.8,Museum Pass
+2026-06-04,Miscellaneous,72.36,Post Office Mailing
+2026-04-04,Food,58.9,Local Diner
+2026-06-14,Food,59.55,Trader Joe's
+2026-04-14,Food,82.16,Local Diner
+2026-04-29,Transport,26.77,Train Transit
+2026-01-29,Food,32.81,Local Diner
+2026-04-27,Food,63.43,UberEats
+2026-02-25,Miscellaneous,33.81,Dry Cleaning
+2026-04-27,Shopping,49.64,Apple Accessories
+2026-05-26,Transport,19.3,Gas Station
+2026-06-20,Food,78.89,Local Diner
+2026-06-04,Food,61.59,Trader Joe's
+2026-04-13,Transport,37.3,Metro Ticket
+2026-01-11,Transport,37.29,Lyft Ride
+2026-03-30,Entertainment,67.87,Museum Pass
+2026-01-17,Shopping,61.81,Clothing Boutique
+2026-05-11,Food,69.5,UberEats
+2026-02-22,Utilities,103.11,Water Utility
+2025-12-30,Entertainment,62.62,Concert Entry
+2025-12-29,Food,41.78,Supermarket Groceries
+2026-02-16,Food,75.23,UberEats
+2026-01-20,Transport,15.31,Train Transit
+2026-01-14,Food,21.0,Local Diner
+2026-06-07,Food,87.05,Local Diner
+2026-06-09,Transport,18.68,City Parking
+2026-02-09,Food,79.05,UberEats
+2026-01-04,Transport,37.84,City Parking
+2025-12-31,Food,75.26,Whole Foods
+2026-03-02,Food,30.02,Blue Bottle Coffee
+2026-01-14,Transport,19.46,City Parking
+2026-01-16,Entertainment,145.75,Bowling
+2026-04-20,Transport,17.87,City Parking
+2026-03-03,Transport,18.75,Gas Station
+2026-04-22,Entertainment,87.6,Cinema Tickets
+2026-01-09,Miscellaneous,20.43,Dry Cleaning
+2026-06-11,Food,49.26,Whole Foods
+2026-06-11,Transport,46.59,City Parking
+2026-04-17,Transport,42.77,Train Transit
+2026-05-06,Food,14.08,UberEats
+2026-04-05,Entertainment,125.42,Netflix Subscription
+2026-02-18,Food,13.57,Starbucks
+2026-05-29,Food,82.25,Trader Joe's
+2026-06-01,Entertainment,127.17,Concert Entry
+2026-03-21,Shopping,156.41,Clothing Boutique
+2026-02-27,Transport,27.29,Metro Ticket
+2026-03-15,Entertainment,78.76,Bowling
+2026-06-16,Transport,37.97,Metro Ticket
+2026-06-05,Shopping,252.04,Clothing Boutique
+2026-02-12,Shopping,41.47,Apple Accessories
+2026-03-07,Food,13.25,UberEats
+2026-05-06,Transport,25.99,Gas Station
+2026-04-11,Transport,19.77,Uber Ride
+2026-06-12,Food,950.0,Michelin Star Private Catering Service
+2026-03-28,Utilities,122.19,Electric Bill
+2026-03-14,Food,31.22,Local Diner
+2026-03-05,Transport,12.06,Uber Ride
+2026-05-10,Food,39.38,Blue Bottle Coffee
+2026-04-11,Utilities,172.71,Mobile Phone Invoice
+2025-12-27,Entertainment,122.25,Netflix Subscription
+2026-03-15,Food,14.76,Supermarket Groceries
+2026-05-27,Food,32.6,UberEats
+2026-05-16,Food,31.26,Supermarket Groceries
+2026-04-08,Shopping,188.18,Amazon Order
+2026-02-17,Transport,5.69,City Parking
+2026-04-14,Entertainment,155.65,Museum Pass
+2026-06-21,Transport,41.33,Metro Ticket
+2026-02-06,Food,60.84,Starbucks
+2026-04-25,Shopping,93.86,Clothing Boutique
+2026-01-17,Food,79.4,Blue Bottle Coffee
+2025-12-30,Utilities,129.73,Electric Bill
+2026-01-25,Transport,39.99,Train Transit
+2026-03-31,Food,47.45,Whole Foods
+2025-12-30,Transport,25.84,Metro Ticket
+2026-05-23,Utilities,152.66,Internet Fiber
+2026-03-18,Shopping,139.14,Nike Store
+2026-06-19,Miscellaneous,60.34,Post Office Mailing
+2026-06-19,Shopping,124.02,Clothing Boutique
+2026-06-09,Food,16.28,Trader Joe's
+2026-04-13,Food,76.79,Blue Bottle Coffee
+2026-02-20,Food,59.32,Blue Bottle Coffee
+2026-04-12,Utilities,166.28,Internet Fiber
+2026-05-19,Shopping,29.6,Apple Accessories
+2026-01-23,Food,57.16,Blue Bottle Coffee
+2026-04-06,Transport,46.89,Gas Station
+2026-04-01,Rent,1200,Monthly Rent payment
+2025-12-26,Transport,19.57,Metro Ticket
+2026-04-24,Food,57.85,Whole Foods
+2026-05-15,Food,31.32,Supermarket Groceries
+2026-06-08,Miscellaneous,31.17,Post Office Mailing
+2026-03-04,Shopping,296.82,Target Checkout
+2026-06-06,Miscellaneous,13.36,Hardware Store
+2026-04-08,Food,64.49,Local Diner
+2026-05-14,Transport,21.38,City Parking
+2026-05-11,Shopping,46.06,Amazon Order
+2026-01-09,Food,17.33,Supermarket Groceries
+2026-05-04,Shopping,170.33,Clothing Boutique
+2026-06-19,Transport,43.23,Metro Ticket
+2026-06-08,Food,25.38,Supermarket Groceries
+2025-12-26,Utilities,82.05,Mobile Phone Invoice
+2026-05-01,Food,56.43,Trader Joe's
+2026-05-03,Shopping,164.81,Clothing Boutique
+2026-05-21,Transport,15.86,Uber Ride
+2026-06-05,Miscellaneous,99.86,Hardware Store
+2026-03-25,Utilities,126.8,Electric Bill
+2026-02-11,Transport,15.51,Gas Station
+2026-03-15,Shopping,26.16,Nike Store
+2026-06-06,Food,37.54,Blue Bottle Coffee
+2026-03-12,Food,62.87,Whole Foods
+2026-01-09,Shopping,273.6,Apple Accessories
+2026-05-01,Rent,1200,Monthly Rent payment
+2026-01-27,Transport,20.95,City Parking
+2026-05-01,Entertainment,132.51,Netflix Subscription
+2026-05-08,Entertainment,21.74,Netflix Subscription
+2026-06-05,Utilities,97.13,Internet Fiber
+2026-06-17,Shopping,314.5,Amazon Order
+2026-05-20,Food,44.25,Local Diner
+2026-01-15,Food,51.07,Supermarket Groceries
+2026-05-13,Food,43.09,Whole Foods
+2026-03-10,Transport,15.19,Lyft Ride
+2026-01-22,Food,79.4,Local Diner
+2026-04-27,Transport,11.42,Train Transit
+2026-02-01,Miscellaneous,44.31,Pharmacy
+2026-01-01,Transport,18.69,City Parking
+2026-01-22,Shopping,111.21,Department Store
+2026-02-24,Food,11.36,UberEats
+2026-04-19,Entertainment,75.7,Netflix Subscription
+2026-03-29,Food,63.35,Whole Foods
+2025-12-30,Food,49.23,Blue Bottle Coffee
+2026-05-19,Transport,44.88,Metro Ticket
+2026-01-12,Transport,34.85,Lyft Ride
+2026-03-06,Entertainment,1500.0,VIP Front Row Concert Box Seats
+2026-03-03,Food,21.07,UberEats
+2026-02-17,Food,15.76,Starbucks
+2026-03-31,Transport,22.83,Uber Ride
+2026-01-26,Transport,11.47,Gas Station
+2026-02-08,Transport,17.04,Train Transit
+2026-05-24,Food,42.36,Trader Joe's
+2026-01-01,Rent,1200,Monthly Rent payment
+2026-03-16,Transport,41.87,Lyft Ride
+2026-06-23,Transport,15.53,Uber Ride
+2026-06-16,Shopping,227.4,Apple Accessories
+2026-04-16,Entertainment,121.96,Cinema Tickets
+2026-03-13,Food,21.3,UberEats
+2026-05-04,Food,69.96,Local Diner
+2026-01-06,Shopping,252.95,Apple Accessories
+2026-01-27,Food,52.99,Supermarket Groceries
+2026-03-10,Food,23.31,Supermarket Groceries
+2026-03-16,Food,37.87,UberEats
+2026-03-02,Entertainment,41.86,Cinema Tickets
+2025-12-29,Miscellaneous,59.21,Dry Cleaning
+2026-04-03,Food,48.19,Local Diner
+2026-02-22,Transport,30.08,Train Transit
+2026-06-13,Food,51.29,UberEats
+2026-02-19,Food,71.19,Blue Bottle Coffee
+2026-04-30,Shopping,125.99,Target Checkout
+2026-04-13,Entertainment,138.03,Netflix Subscription
+2026-05-10,Miscellaneous,3499.99,Premium Macbook Pro Workstation Purchase
+2026-03-27,Entertainment,83.82,Museum Pass
+2026-02-24,Transport,26.06,Uber Ride
+2026-02-05,Shopping,26.57,Amazon Order
+2026-02-06,Transport,44.95,Train Transit
+2026-01-06,Transport,12.38,City Parking
+2026-05-16,Transport,18.73,Metro Ticket
+2026-06-01,Rent,1200,Monthly Rent payment
+2026-02-22,Food,12.73,Local Diner
+2026-01-24,Food,67.04,Supermarket Groceries
+2026-06-03,Shopping,142.15,Nike Store
+2026-05-07,Transport,19.93,Gas Station
+2026-05-28,Food,20.56,UberEats
+2026-03-09,Food,20.42,Blue Bottle Coffee
+2026-04-22,Miscellaneous,66.6,Post Office Mailing
+2026-03-12,Transport,7.25,Train Transit
+2026-04-16,Transport,23.36,Uber Ride
+2026-01-03,Food,37.41,Supermarket Groceries
+2026-06-18,Shopping,94.68,Apple Accessories
+2026-05-14,Food,36.58,Starbucks
+2026-04-28,Transport,22.68,City Parking
+2026-04-22,Food,21.83,Local Diner
+2026-01-05,Entertainment,130.34,Bowling
+2026-04-07,Transport,20.97,Gas Station
+2026-03-24,Shopping,45.14,Department Store
+2026-03-25,Food,43.78,Local Diner
+2026-01-19,Food,69.92,Blue Bottle Coffee
+2026-02-27,Food,51.06,Whole Foods
+2026-06-01,Shopping,43.96,Department Store
+2026-02-07,Transport,37.82,Lyft Ride
+2026-04-07,Food,18.44,Blue Bottle Coffee
+2026-03-24,Transport,17.52,Gas Station
+2026-03-12,Utilities,148.07,Internet Fiber
+2026-06-23,Food,54.46,Whole Foods
+2026-04-13,Shopping,138.25,Amazon Order
+2026-06-08,Transport,28.69,City Parking
+2026-04-28,Food,12.3,UberEats
+2026-04-08,Miscellaneous,48.35,Pharmacy
+2026-02-08,Entertainment,34.83,Bowling
+2026-03-04,Food,45.11,Whole Foods
+2026-02-14,Food,43.9,Trader Joe's
+2026-05-25,Food,32.91,Supermarket Groceries
+2026-05-03,Food,30.27,Supermarket Groceries
+2026-02-02,Food,23.95,Starbucks
+2026-05-10,Miscellaneous,15.53,Dry Cleaning
+2026-06-03,Food,15.68,Blue Bottle Coffee
+2026-03-08,Miscellaneous,18.1,Post Office Mailing
+2026-02-17,Shopping,178.16,Target Checkout
+2026-05-29,Entertainment,119.96,Cinema Tickets
+2026-06-24,Shopping,59.83,Clothing Boutique
+2026-05-30,Food,29.61,Supermarket Groceries
+2026-03-14,Transport,42.21,Lyft Ride
+2026-01-18,Food,78.48,Blue Bottle Coffee
+2026-02-01,Rent,1200,Monthly Rent payment
+2026-01-20,Food,78.2,Blue Bottle Coffee
+2026-01-10,Food,25.47,Trader Joe's
+2026-05-27,Shopping,197.07,Clothing Boutique
+2026-05-19,Food,24.76,UberEats
+2026-05-08,Food,44.92,Blue Bottle Coffee
+2025-12-27,Transport,42.47,Lyft Ride
+2026-05-12,Food,35.31,Trader Joe's
+2025-12-28,Food,74.08,Trader Joe's
+2026-04-19,Transport,37.4,City Parking
+2026-05-09,Food,11.0,Supermarket Groceries
+2026-06-14,Transport,29.87,Train Transit
+2026-04-02,Food,49.88,UberEats
+2026-03-01,Rent,1200,Monthly Rent payment
+2026-05-21,Food,57.49,Whole Foods
+2026-05-16,Entertainment,88.79,Spotify Premium
+2026-01-16,Transport,29.25,Gas Station
+2026-02-19,Miscellaneous,94.93,Post Office Mailing
+2026-03-24,Food,45.12,Local Diner
+2026-06-22,Food,67.17,Trader Joe's
