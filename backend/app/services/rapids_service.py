@@ -96,3 +96,6 @@ class RapidsService:
         }
         
         return df_cpu, performance_metrics
+
+rapids_service = RapidsService()
+

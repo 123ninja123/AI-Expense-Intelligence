@@ -106,8 +106,8 @@ class MlService:
         features = df_copy[['amount', 'category_code', 'day_of_week']].values
         
         # Isolation Forest: set contamination to roughly 5% anomalies
-        # If dataset size is tiny, auto-adjust contamination
-        contamination = min(0.05, max(0.01, 1.0 / len(df_copy)))
+        # If dataset size is tiny, auto-adjust contamination to flag at least one outlier
+        contamination = min(0.15, max(0.05, 1.0 / len(df_copy)))
         model = IsolationForest(contamination=contamination, random_state=42)
         
         try:
